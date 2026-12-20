@@ -1,0 +1,7 @@
+# Old addresses that should still work. Each line sends an old address to a page or file on this site:
+#   /old/ -> /new/
+/home/ -> /
+/new-blog/ -> /meet-your-leaders/
+/union-history-yiru/ -> /union-history/
+/store/ -> /
+/cart/ -> /
